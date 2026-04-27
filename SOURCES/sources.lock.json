@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "ipxe-20260101-git7c39c04.tar.gz",
+      "gost12": "65e405d7ae480a92874d02dadc78d46580729ffd43987f47bfa6318366980285",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "ipxe-20260101-git7c39c04.tar.gz",
+      "remote_url": null,
+      "sha256": "e5bec3cbeb84d4151cc30230e2b2a14019442a63d3e9a4016ed9166deff75921",
+      "size": 4427327,
+      "token": "ipxe-20260101-git7c39c04.tar.gz",
+      "wanted": "ipxe-20260101-git7c39c04.tar.gz"
+    },
+    {
+      "dst_name": "0001-build-customize-configuration.patch",
+      "gost12": "6e77575b55876d465ac5a0872f797651e575dc4eefbd395b1d3c2474971c41a5",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "0001-build-customize-configuration.patch",
+      "remote_url": null,
+      "sha256": "95739e002af6cac5624e559b76752544ab97ac8313f67b21d18a3e2d40ee0de7",
+      "size": 449,
+      "token": "0001-build-customize-configuration.patch",
+      "wanted": "0001-build-customize-configuration.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "ipxe",
+    "dir_policy": "spec-basename",
+    "epoch": "1",
+    "evr": "1:20260101-1",
+    "name": "ipxe",
+    "release": "1",
+    "version": "20260101"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "ipxe.spec",
+    "gost12": "0ca17d787c3e0385e508c3a23d9a750c69985dc1acdfe030c7a44ce7844393c3",
+    "preprocessed_sha256": "c3514376e1e69c61746ccb819baacb7e9ee959883551e431673c3c2227dd9dd3",
+    "sha256": "7316087fb00bceb3f9752a0c046d2d9f4e23bb05fb7b02ec83755f6fcac36073"
+  }
+}

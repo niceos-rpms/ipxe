@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://ipxe.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only AND (GPL-2.0-only OR MPL-1.1) AND ISC AND MIT AND BSD-2-Clause AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "ipxe",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ipxe"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:20260101-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7316087fb00bceb3f9752a0c046d2d9f4e23bb05fb7b02ec83755f6fcac36073"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fc7469e1d94b614c4a3a8c70c2a206d45ce292358c576f8488fb16a635c19645"
+        }
+      ],
+      "purl": "pkg:rpm/ipxe@20260101-1?epoch=1",
+      "type": "library",
+      "version": "20260101-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e5bec3cbeb84d4151cc30230e2b2a14019442a63d3e9a4016ed9166deff75921"
+        }
+      ],
+      "name": "ipxe-20260101-git7c39c04.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "ipxe-20260101-git7c39c04.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ipxe-20260101-git7c39c04.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "95739e002af6cac5624e559b76752544ab97ac8313f67b21d18a3e2d40ee0de7"
+        }
+      ],
+      "name": "0001-build-customize-configuration.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "0001-build-customize-configuration.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-build-customize-configuration.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://ipxe.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only AND (GPL-2.0-only OR MPL-1.1) AND ISC AND MIT AND BSD-2-Clause AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "ipxe",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ipxe"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:20260101-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7316087fb00bceb3f9752a0c046d2d9f4e23bb05fb7b02ec83755f6fcac36073"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fc7469e1d94b614c4a3a8c70c2a206d45ce292358c576f8488fb16a635c19645"
+        }
+      ],
+      "purl": "pkg:rpm/ipxe@20260101-1?epoch=1",
+      "type": "library",
+      "version": "20260101-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

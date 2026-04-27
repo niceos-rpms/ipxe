@@ -1,0 +1,74 @@
+{
+  "actions": [
+    "spec_created",
+    "source_added:ipxe-20260101-git7c39c04.tar.gz",
+    "source_added:0001-build-customize-configuration.patch",
+    "sources_sha256_written",
+    "sources_extra_sha256_written",
+    "sources_gost_written",
+    "sources_extra_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
+  "diff": {
+    "package": "ipxe",
+    "package_fields": {
+      "epoch": {
+        "changed": true,
+        "new": "1",
+        "old": null
+      },
+      "evr": {
+        "changed": true,
+        "new": "1:20260101-1",
+        "old": null
+      },
+      "name": {
+        "changed": false,
+        "new": "ipxe",
+        "old": null
+      },
+      "release": {
+        "changed": true,
+        "new": "1",
+        "old": null
+      },
+      "version": {
+        "changed": true,
+        "new": "20260101",
+        "old": null
+      }
+    },
+    "sources": {
+      "added": [
+        "0001-build-customize-configuration.patch",
+        "ipxe-20260101-git7c39c04.tar.gz"
+      ],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 0,
+      "removed": [],
+      "unchanged": []
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": null,
+      "exists_in_core": false,
+      "new_sha256": "7316087fb00bceb3f9752a0c046d2d9f4e23bb05fb7b02ec83755f6fcac36073",
+      "old_lock_sha256": null
+    },
+    "spec_file": "ipxe.spec",
+    "status": "new"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "ipxe",
+  "run_id": "20260427T174617Z"
+}

@@ -1,0 +1,127 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:ipxe:ipxe:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "EfiRom",
+      "binutils",
+      "gcc",
+      "liblzma-devel",
+      "make",
+      "mtools",
+      "perl",
+      "syslinux",
+      "xorriso",
+      "xz"
+    ],
+    "Obsoletes": [
+      "gpxe < 1:20260101-1",
+      "gpxe-roms-qemu < 1:20260101-1"
+    ],
+    "Provides": [
+      "gpxe = 1:20260101-1",
+      "ipxe-roms-qemu = 1:20260101-1"
+    ],
+    "Requires": [
+      "ipxe-bootimgs = 1:20260101-1",
+      "ipxe-roms-qemu = 1:20260101-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/ipxe@20260101-1?epoch=1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": true,
+    "sources_added": 2,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fc7469e1d94b614c4a3a8c70c2a206d45ce292358c576f8488fb16a635c19645",
+  "metadata_format": 2,
+  "package_dir": "ipxe",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/ipxe.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "ipxe-20260101-git7c39c04.tar.gz",
+        "gost12": "65e405d7ae480a92874d02dadc78d46580729ffd43987f47bfa6318366980285",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "ipxe-20260101-git7c39c04.tar.gz",
+        "remote_url": null,
+        "sha256": "e5bec3cbeb84d4151cc30230e2b2a14019442a63d3e9a4016ed9166deff75921",
+        "size": 4427327,
+        "token": "ipxe-20260101-git7c39c04.tar.gz",
+        "wanted": "ipxe-20260101-git7c39c04.tar.gz"
+      },
+      {
+        "dst_name": "0001-build-customize-configuration.patch",
+        "gost12": "6e77575b55876d465ac5a0872f797651e575dc4eefbd395b1d3c2474971c41a5",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "0001-build-customize-configuration.patch",
+        "remote_url": null,
+        "sha256": "95739e002af6cac5624e559b76752544ab97ac8313f67b21d18a3e2d40ee0de7",
+        "size": 449,
+        "token": "0001-build-customize-configuration.patch",
+        "wanted": "0001-build-customize-configuration.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": "1",
+    "evr": "1:20260101-1",
+    "gost12": "0ca17d787c3e0385e508c3a23d9a750c69985dc1acdfe030c7a44ce7844393c3",
+    "license": "GPL-2.0-only AND (GPL-2.0-only OR MPL-1.1) AND ISC AND MIT AND BSD-2-Clause AND BSD-3-Clause",
+    "name_tag": "ipxe",
+    "preprocessed_sha256": "c3514376e1e69c61746ccb819baacb7e9ee959883551e431673c3c2227dd9dd3",
+    "release": "1",
+    "sha256": "7316087fb00bceb3f9752a0c046d2d9f4e23bb05fb7b02ec83755f6fcac36073",
+    "summary": "PXE boot firmware (iPXE) for Proxmox/QEMU / PXE-прошивка сетевой загрузки iPXE для Proxmox/QEMU",
+    "url": "https://ipxe.org/",
+    "version": "20260101"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ipxe.org"
+    ]
+  }
+}
